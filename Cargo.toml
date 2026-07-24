@@ -1,0 +1,26 @@
+[workspace]
+members = [
+  "crates/lez-lite-sdk-core",
+  "crates/lez-lite-sdk-macros",
+  "crates/lez-lite-sdk",
+  "examples/counter",
+  "examples/cpi-pair",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/FLYERGLITCHY/lez-lite-sdk"
+homepage = "https://github.com/FLYERGLITCHY/lez-lite-sdk"
+readme = "README.md"
+rust-version = "1.80"
+
+[workspace.dependencies]
+lez-lite-sdk-core = { path = "crates/lez-lite-sdk-core" }
+lez-lite-sdk-macros = { path = "crates/lez-lite-sdk-macros" }
+lez-lite-sdk = { path = "crates/lez-lite-sdk" }
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full", "extra-traits"] }
+
